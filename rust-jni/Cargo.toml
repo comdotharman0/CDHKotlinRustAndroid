@@ -1,0 +1,12 @@
+[package]
+name = "cdh-rust-jni"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "rust_jni"
+crate-type = ["cdylib"]
+
+[dependencies]
+cdh-core = { path = "../core-rust" }
